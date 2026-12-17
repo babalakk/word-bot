@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>DuoCards 間隔單字卡</title>
+  <title>WordBot 間隔單字卡</title>
   <link rel="manifest" href="./manifest.json" />
   <meta name="theme-color" content="#F7F5F0" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -464,7 +464,7 @@
 </head>
 <body>
   <header>
-    <div class="brand">DuoCards 單字卡</div>
+    <div class="brand">WordBot 單字卡</div>
     <button class="sync-pill" id="syncPill" title="點選立即同步">
       <span class="sync-dot" id="syncDot"></span>
       <span id="syncText">本機模式</span>
@@ -1180,7 +1180,7 @@
       const blob = new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = `duocards_backup_${todayStr()}.csv`;
+      a.download = `wordbot_backup_${todayStr()}.csv`;
       a.click();
     };
 
