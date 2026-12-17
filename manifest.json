@@ -1,0 +1,10 @@
+{
+  "name": "DuoCards 間隔單字卡",
+  "short_name": "單字卡",
+  "description": "個人化間隔重複（SM-2）英文單字卡練習工具",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#2C2A26",
+  "orientation": "portrait"
+}
